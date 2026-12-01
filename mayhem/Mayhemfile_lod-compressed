@@ -1,0 +1,6 @@
+project: savantenvs/OpenEnroth
+target: lod-compressed
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_lod_compressed
+    libfuzzer: true
+    timeout: 10

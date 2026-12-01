@@ -1,0 +1,6 @@
+project: savantenvs/OpenEnroth
+target: map-outdoor
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_map_outdoor
+    libfuzzer: true
+    timeout: 10

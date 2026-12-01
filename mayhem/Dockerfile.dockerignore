@@ -1,0 +1,8 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git and submodules; only local build trees
+# (upstream's .gitignore'd build-*/build_* dirs) and editor cruft are left out.
+build/
+build-*/
+build_*/
+**/*.o
+.DS_Store
+*.swp

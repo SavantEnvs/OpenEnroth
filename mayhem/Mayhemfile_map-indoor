@@ -1,0 +1,6 @@
+project: savantenvs/OpenEnroth
+target: map-indoor
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_map_indoor
+    libfuzzer: true
+    timeout: 10

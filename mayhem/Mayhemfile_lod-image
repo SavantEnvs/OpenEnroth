@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: lod-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lod-image/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_lod_image
+    libfuzzer: true
+    timeout: 10

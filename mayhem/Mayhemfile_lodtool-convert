@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: lodtool-convert
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lodtool-convert/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_lodtool_convert
+    libfuzzer: true
+    timeout: 10

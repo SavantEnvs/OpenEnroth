@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: lod-sprite
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lod-sprite/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_lod_sprite
+    libfuzzer: true
+    timeout: 10

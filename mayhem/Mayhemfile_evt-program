@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: evt-program
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/evt-program/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_evt_program
+    libfuzzer: true
+    timeout: 10

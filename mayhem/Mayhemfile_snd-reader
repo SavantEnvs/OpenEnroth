@@ -1,0 +1,6 @@
+project: savantenvs/OpenEnroth
+target: snd-reader
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_snd_reader
+    libfuzzer: true
+    timeout: 10

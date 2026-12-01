@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: config-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/config-load/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_config_load
+    libfuzzer: true
+    timeout: 10

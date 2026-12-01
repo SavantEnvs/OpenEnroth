@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: png-decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/png-decode/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_png_decode
+    libfuzzer: true
+    timeout: 10

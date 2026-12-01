@@ -1,0 +1,9 @@
+project: savantenvs/OpenEnroth
+target: lod-font
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lod-font/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_lod_font
+    libfuzzer: true
+    timeout: 10

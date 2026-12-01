@@ -1,0 +1,6 @@
+project: savantenvs/OpenEnroth
+target: vid-reader
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_vid_reader
+    libfuzzer: true
+    timeout: 10
